@@ -35,7 +35,7 @@
                     <p class="text-gray-500 text-xs mt-3" data-i18n="about.stat1_desc">Konsisten belajar dan membangun project nyata sejak 2021</p>
                 </div>
                 <div class="tilt-card bg-dark-800/30 backdrop-blur-sm border border-gray-800/50 rounded-xl p-6 hover:border-accent-cyan/20 transition-all duration-500 flex flex-col justify-center" data-animate="fade-up" data-delay="0.4">
-                    <div class="text-4xl font-bold text-accent-cyan mb-1 font-heading" data-i18n="about.stat2_num">5+</div>
+                    <div class="text-4xl font-bold text-accent-cyan mb-1 font-heading" data-i18n="about.stat2_num">7+</div>
                     <div class="text-gray-400 text-sm" data-i18n="about.stat2_label">Projects Completed</div>
                     <div class="w-full h-px bg-gray-800 mt-3"></div>
                     <p class="text-gray-500 text-xs mt-3" data-i18n="about.stat2_desc">Dari web app hingga sistem manajemen</p>

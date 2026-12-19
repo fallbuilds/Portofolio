@@ -9,7 +9,7 @@
     <!-- Primary SEO Meta Tags -->
     <meta name="title" content="Naufal Ramadhan Wicaksana | Beginner Developer & Web Developer Tanjungpinang">
     <meta name="description" content="Portofolio resmi Naufal Ramadhan Wicaksana. Beginner Developer dari Tanjungpinang, Kepulauan Riau yang berfokus membangun aplikasi web modern, performa tinggi, dan responsif menggunakan Laravel, React, PHP, Tailwind CSS, dan REST API.">
-    <meta name="keywords" content="Naufal Ramadhan Wicaksana, Naufal Ramadhan, fallbuilds, Beginner Developer, Web Developer Tanjungpinang, Web Developer Kepulauan Riau, Web Developer Indonesia, Laravel Developer, Frontend Developer, Backend Developer, Full Stack Developer, Programmer Tanjungpinang, Kagenime, JMB Cargo, Jagoan Pay">
+    <meta name="keywords" content="Naufal Ramadhan Wicaksana, Naufal Ramadhan, fallbuilds, Beginner Developer, Web Developer Tanjungpinang, Web Developer Kepulauan Riau, Web Developer Indonesia, Laravel Developer, Frontend Developer, Backend Developer, Full Stack Developer, Programmer Tanjungpinang, Kagenime, Qinzoku, SakuRakyat, JMB Cargo, Jaya Multi Berkah, Jagoan Pay">
     <meta name="author" content="Naufal Ramadhan Wicaksana">
     <meta name="creator" content="Naufal Ramadhan Wicaksana">
     <meta name="publisher" content="Naufal Ramadhan Wicaksana">
@@ -111,7 +111,9 @@
           "sameAs": [
             "https://github.com/fallbuilds",
             "https://kagenime.eu.cc",
-            "https://jmbcargo.com",
+            "https://qinzoku.eu.cc",
+            "https://sakurakyat.eu.cc",
+            "https://jayamultiberkah.com",
             "https://jagoanpayment.com/"
           ]
         },

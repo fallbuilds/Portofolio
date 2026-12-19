@@ -11,11 +11,13 @@
             @foreach($projects ?? [] as $project)
             @php
                 $i18nKey = match(true) {
+                    str_contains(strtolower($project->title), 'qinzoku') => 'projects.qinzoku_desc',
+                    str_contains(strtolower($project->title), 'kagenime') => 'projects.kagenime_desc',
                     str_contains(strtolower($project->title), 'cargo') => 'projects.jmb_desc',
                     str_contains(strtolower($project->title), 'jagoan') => 'projects.jagoan_desc',
                     str_contains(strtolower($project->title), 'ling') => 'projects.ling_desc',
+                    str_contains(strtolower($project->title), 'api') => 'projects.sakurakyat_api_desc',
                     str_contains(strtolower($project->title), 'sakurakyat') => 'projects.sakurakyat_desc',
-                    str_contains(strtolower($project->title), 'kagenime') => 'projects.kagenime_desc',
                     default => null,
                 };
             @endphp

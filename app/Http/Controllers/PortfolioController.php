@@ -18,11 +18,29 @@ class PortfolioController extends Controller
                 'image' => 'images/kagenime.png'
             ],
             (object) [
+                'title' => 'Qinzoku',
+                'description' => 'Platform streaming anime & donghua modern dengan katalog update episode harian, antarmuka responsif dark mode, dan pemutaran video berkecepatan tinggi.',
+                'technologies' => ['Laravel', 'Tailwind CSS', 'JavaScript', 'REST API'],
+                'github_url' => null,
+                'demo_url' => 'https://qinzoku.eu.cc',
+                'featured' => true,
+                'image' => 'images/qinzoku.png'
+            ],
+            (object) [
+                'title' => 'SakuRakyat',
+                'description' => 'Platform web top up game dan pembelian produk digital otomatis 24/7 (Free Fire, Mobile Legends, Token PLN, E-Wallet) dengan sistem transaksi instan dan aman.',
+                'technologies' => ['Laravel', 'Tailwind CSS', 'MySQL', 'Payment Gateway'],
+                'github_url' => null,
+                'demo_url' => 'https://sakurakyat.eu.cc',
+                'featured' => true,
+                'image' => 'images/sakurakyat.png'
+            ],
+            (object) [
                 'title' => 'JMB Cargo',
                 'description' => 'Sistem manajemen pengiriman barang dengan fitur tracking real-time, invoice otomatis, dan dashboard analytics.',
                 'technologies' => ['Laravel', 'PHP', 'MySQL', 'Tailwind CSS'],
                 'github_url' => null,
-                'demo_url' => 'https://jmbcargo.com',
+                'demo_url' => 'https://jayamultiberkah.com',
                 'featured' => true,
                 'image' => 'images/jmb-cargo.png'
             ],

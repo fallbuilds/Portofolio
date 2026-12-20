@@ -23,10 +23,10 @@
     <meta name="format-detection" content="telephone=no, address=no, email=no">
     
     <!-- Canonical & Multilingual / Hreflang -->
-    <link rel="canonical" href="https://naufalramadhan.eu.cc/">
-    <link rel="alternate" hreflang="id" href="https://naufalramadhan.eu.cc/">
-    <link rel="alternate" hreflang="en" href="https://naufalramadhan.eu.cc/">
-    <link rel="alternate" hreflang="x-default" href="https://naufalramadhan.eu.cc/">
+    <link rel="canonical" href="https://naufalramadhan.cv/">
+    <link rel="alternate" hreflang="id" href="https://naufalramadhan.cv/">
+    <link rel="alternate" hreflang="en" href="https://naufalramadhan.cv/">
+    <link rel="alternate" hreflang="x-default" href="https://naufalramadhan.cv/">
     
     <!-- Geographic / Local SEO (Google Search Geo-Targeting) -->
     <meta name="geo.region" content="ID-KR">
@@ -37,11 +37,11 @@
     <!-- Open Graph / Facebook / WhatsApp / LinkedIn / Discord -->
     <meta property="og:site_name" content="Naufal Ramadhan Wicaksana Portfolio">
     <meta property="og:type" content="profile">
-    <meta property="og:url" content="https://naufalramadhan.eu.cc/">
+    <meta property="og:url" content="https://naufalramadhan.cv/">
     <meta property="og:title" content="Naufal Ramadhan Wicaksana | Beginner Developer">
     <meta property="og:description" content="Portofolio resmi Naufal Ramadhan Wicaksana. Menampilkan proyek web modern, REST API, Laravel, React, dan keahlian full-stack development.">
-    <meta property="og:image" content="https://naufalramadhan.eu.cc/images/profile.png">
-    <meta property="og:image:secure_url" content="https://naufalramadhan.eu.cc/images/profile.png">
+    <meta property="og:image" content="https://naufalramadhan.cv/images/profile.png">
+    <meta property="og:image:secure_url" content="https://naufalramadhan.cv/images/profile.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -57,10 +57,10 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@fallbuilds">
     <meta name="twitter:creator" content="@fallbuilds">
-    <meta name="twitter:url" content="https://naufalramadhan.eu.cc/">
+    <meta name="twitter:url" content="https://naufalramadhan.cv/">
     <meta name="twitter:title" content="Naufal Ramadhan Wicaksana | Beginner Developer">
     <meta name="twitter:description" content="Portofolio resmi Naufal Ramadhan Wicaksana. Web Developer spesialis Laravel, React, Tailwind CSS, dan REST API.">
-    <meta name="twitter:image" content="https://naufalramadhan.eu.cc/images/profile.png">
+    <meta name="twitter:image" content="https://naufalramadhan.cv/images/profile.png">
     <meta name="twitter:image:alt" content="Naufal Ramadhan Wicaksana Portfolio">
     
     <!-- Mobile App, PWA & Theme Optimization -->
@@ -83,13 +83,13 @@
       "@@graph": [
         {
           "@@type": "Person",
-          "@@id": "https://naufalramadhan.eu.cc/#person",
+          "@@id": "https://naufalramadhan.cv/#person",
           "name": "Naufal Ramadhan Wicaksana",
           "alternateName": ["Naufal Ramadhan", "fallbuilds"],
           "jobTitle": "Beginner Developer",
           "description": "Beginner Developer berpengalaman membangun aplikasi web modern dengan Laravel, PHP, JavaScript, dan teknologi web terkini.",
-          "url": "https://naufalramadhan.eu.cc/",
-          "image": "https://naufalramadhan.eu.cc/images/profile.png",
+          "url": "https://naufalramadhan.cv/",
+          "image": "https://naufalramadhan.cv/images/profile.png",
           "email": "mailto:naufalramadhanwicaksana@gmail.com",
           "address": {
             "@@type": "PostalAddress",
@@ -119,22 +119,22 @@
         },
         {
           "@@type": "WebSite",
-          "@@id": "https://naufalramadhan.eu.cc/#website",
-          "url": "https://naufalramadhan.eu.cc/",
+          "@@id": "https://naufalramadhan.cv/#website",
+          "url": "https://naufalramadhan.cv/",
           "name": "Naufal Ramadhan Wicaksana Portfolio",
           "description": "Portofolio resmi Naufal Ramadhan Wicaksana - Web Developer dari Tanjungpinang, Indonesia.",
           "publisher": {
-            "@@id": "https://naufalramadhan.eu.cc/#person"
+            "@@id": "https://naufalramadhan.cv/#person"
           },
           "inLanguage": ["id", "en"]
         },
         {
           "@@type": "ProfilePage",
-          "@@id": "https://naufalramadhan.eu.cc/#profilepage",
-          "url": "https://naufalramadhan.eu.cc/",
+          "@@id": "https://naufalramadhan.cv/#profilepage",
+          "url": "https://naufalramadhan.cv/",
           "name": "Naufal Ramadhan Wicaksana - Profil & Portofolio",
           "mainEntity": {
-            "@@id": "https://naufalramadhan.eu.cc/#person"
+            "@@id": "https://naufalramadhan.cv/#person"
           }
         }
       ]

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://naufalramadhan.eu.cc/sitemap.xml
+Sitemap: https://naufalramadhan.cv/sitemap.xml
